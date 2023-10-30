@@ -1,0 +1,3 @@
+- call sql accounting people on behalf of Acfirst to ask about possibilities of extending their product
+- may need to use ngrok/xampp to expose local port to the internet
+- SQL accounting db is Firebird
